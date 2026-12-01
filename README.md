@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="profile-card.svg" width="100%" alt="QiuHu GitHub Profile Card" />
+<img src="assets/profile-banner-q65.jpg" width="100%" alt="Anime-style illustrated profile banner" />
+
+# Hi, I'm QiuHu 👋
 
 ### 让想法落地，让工具真正好用
 
-测试工程师 · 独立开发者 · 技术爱好者
+软件测试工程师 · 独立开发者 · 技术爱好者
 
 [![GitHub](https://img.shields.io/badge/GitHub-2982136527-172b3b?style=flat-square&logo=github)](https://github.com/2982136527)
 [![Projects](https://img.shields.io/badge/Projects-持续构建-2bbfae?style=flat-square&logo=github)](https://github.com/2982136527?tab=repositories)
@@ -14,7 +16,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## 🌱 About Me
 
 - 专注软件质量保障、自动化测试与问题定位。
 - 熟悉 Android、Windows、智能硬件等测试场景。
