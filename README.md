@@ -6,6 +6,6 @@
 
 Test Engineer · Mobile & Embedded · Automation & Debugging
 
-<img src="https://raw.githubusercontent.com/2982136527/2982136527/main/profile-card.svg" width="960" />
+<img src="https://raw.githubusercontent.com/2982136527/2982136527/main/profile-card.svg" width="960" height="520" />
 
 </div>
