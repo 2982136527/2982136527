@@ -232,19 +232,19 @@
 <rect x="32" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(36,48)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">github-profile-card</text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-14</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">动态 GitHub 个人主页 SVG 卡片，...</text>
 
 </g><rect x="248" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(252,48)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">free-proxy-sub</text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-14</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
 <circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Python</text>
 </g><rect x="464" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(468,48)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">2982136527</text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-14</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">Config files for my Gi...</text>
 
 </g><rect x="680" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
@@ -447,117 +447,117 @@
 <circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">JavaScript</text>
 </g><rect x="32" y="568" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(36,570)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">nooma <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">自托管的影视工具集：PT 刷流、订阅、云盘（...</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Go</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">mc-rust <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-14</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">Minecraft: Java Editio...</text>
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Rust</text>
 </g><rect x="248" y="568" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(252,570)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">tack <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">TypeScript</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">RK-blog <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-14</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">跑在 ARM 板上的个人博客引擎 —— 纯 ...</text>
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Go</text>
 </g><rect x="464" y="568" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(468,570)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">mlog-content <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-14</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">Private content for ML...</text>
 
 </g><rect x="680" y="568" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(684,570)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">ysb-scrape <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-12</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">刮削整理器：消费姬神榜 /api/v1，生成...</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">nooma <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">自托管的影视工具集：PT 刷流、订阅、云盘（...</text>
 <circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">Go</text>
 </g><rect x="32" y="626" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(36,628)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">mc-rust <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-11</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">Minecraft: Java Editio...</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Rust</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">tack <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-13</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">TypeScript</text>
 </g><rect x="248" y="626" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(252,628)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">jishenbang <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-10</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">姬神榜：avbase 演员 ↔ 番号对照库。...</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">ysb-scrape <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-12</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">刮削整理器：消费姬神榜 /api/v1，生成...</text>
 <circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Go</text>
 </g><rect x="464" y="626" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(468,628)" clip-path="url(#cardTextClip)">
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">jishenbang <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-10</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">姬神榜：avbase 演员 ↔ 番号对照库。...</text>
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Go</text>
+</g><rect x="680" y="626" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(684,628)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">panda-memes <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-08</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">私人熊猫头龙图表情包库（私有，不对外分发）</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Python</text>
-</g><rect x="680" y="626" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(684,628)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Python</text>
+</g><rect x="32" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(36,686)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">mipad2-dash-private <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-08</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">C</text>
-</g><rect x="32" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(36,686)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">C</text>
+</g><rect x="248" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(252,686)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">tianyuan-life <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-11-19</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">田园食光：生活经营与探索游戏，保留3D基线并...</text>
-<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">JavaScript</text>
-</g><rect x="248" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(252,686)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">pug-translate <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-11-08</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">Safari 网页翻译扩展：视口优先、B站/...</text>
 <circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">JavaScript</text>
 </g><rect x="464" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(468,686)" clip-path="url(#cardTextClip)">
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">pug-translate <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-11-08</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">Safari 网页翻译扩展：视口优先、B站/...</text>
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">JavaScript</text>
+</g><rect x="680" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(684,686)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">smby <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-31</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">HTML</text>
-</g><rect x="680" y="684" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(684,686)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">HTML</text>
+</g><rect x="32" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(36,744)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">keyless-mcp-search <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-18</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">TypeScript</text>
-</g><rect x="32" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(36,744)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">TypeScript</text>
+</g><rect x="248" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(252,744)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">Goren <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-16</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Dart</text>
-</g><rect x="248" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(252,744)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Dart</text>
+</g><rect x="464" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(468,744)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">shell-browser <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-16</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">在终端里读网页：单个 Go 二进制，自己把 ...</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Go</text>
-</g><rect x="464" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(468,744)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">Go</text>
+</g><rect x="680" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(684,744)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">guoqi <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-04</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">TypeScript</text>
-</g><rect x="680" y="742" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(684,744)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">TypeScript</text>
+</g><rect x="32" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(36,802)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">javbus-forum-mobile <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-09-30</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">老司機論壇（javbus.com/forum...</text>
-<circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">Go</text>
-</g><rect x="32" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(36,802)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Go</text>
+</g><rect x="248" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(252,802)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">mpic <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-09-28</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">多用户公开相册图床系统，图片存储于 GitH...</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">TypeScript</text>
-</g><rect x="248" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(252,802)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">TypeScript</text>
+</g><rect x="464" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(468,802)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">orrin <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-09-06</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">为 NAS 与自托管场景打造的私人影音平台 ...</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Go</text>
-</g><rect x="464" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(468,802)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">RK-blog <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-08-16</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">跑在 ARM 板上的个人博客引擎 —— 纯 ...</text>
 <circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Go</text>
 </g><rect x="680" y="800" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(684,802)" clip-path="url(#cardTextClip)">
